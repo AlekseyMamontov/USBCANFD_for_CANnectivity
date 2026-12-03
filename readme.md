@@ -226,7 +226,7 @@ https://github.com/linux-can
 
 
 
-# <img src="https://github.com/Schildkroet/CANgaroo/raw/master/src/assets/cangaroo.png" width="48" height="48"> CANgaroo
+# <img src="https://github.com/Schildkroet/CANgaroo/raw/master/src/assets/cangaroo.png" width="48" height="48"> CANgaroo ( Windows, Linux)
 
 Schildkroet (https://github.com/Schildkroet/CANgaroo)
 
