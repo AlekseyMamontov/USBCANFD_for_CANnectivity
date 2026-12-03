@@ -133,12 +133,6 @@ west build -p always -b usbcanfd_dual  cannectivity/app/ -- -DCONFIG_USBD_GS_USB
 </pre>
 
 
-<img width="400" src="https://github.com/user-attachments/assets/a508788d-5727-4ed4-b45b-816edb9ab047" />
-
-
-
-
-
 
 **CANBRIDGE G473 (3 ch)** 
 
@@ -218,6 +212,8 @@ can-module.com
 
 <img src="https://github.com/AlekseyMamontov/CANnectivity-CANFD-adapters/blob/main/img/Box_CANFD_DUAL_adapter.jpg" width="300" alt="3D-printable enclosures for CAN FD adapters">
 <img src="https://github.com/AlekseyMamontov/CANnectivity-CANFD-adapters/blob/main/img/Box_CANFD_DUAL_adapter2.jpg" width="300" alt="3D-printable enclosures for CAN FD adapters">
+
+<img width="400" src="https://github.com/user-attachments/assets/a508788d-5727-4ed4-b45b-816edb9ab047" />
 
 
 *CAN Bus Software Overview* 
