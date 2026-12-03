@@ -254,7 +254,8 @@ https://netcult.ch/elmue/HUD%20ECU%20Hacker/
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/ba4be45a-cd73-4e79-9abd-2cc564fae645" />
 
-<img width="500"  alt="image" src="https://github.com/user-attachments/assets/e0985ecc-7b8e-434a-8c33-f468ef6b420c" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e723940d-6808-453c-aa06-46e05f34be2f" />
+
 
 
 * firmware *
