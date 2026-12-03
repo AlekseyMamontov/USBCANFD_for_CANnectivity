@@ -230,7 +230,7 @@ https://github.com/linux-can
 
 Schildkroet (https://github.com/Schildkroet/CANgaroo)
 
-This CANgaroo version 0.6.2 works correctly with CANnectivity CAN FD and Candlelight 2.5 FD multichannel adapters using the gs_usb protocol in Windows.
+This CANgaroo version 0.7 works correctly with CANnectivity CAN FD and Candlelight 2.5 FD multichannel adapters using the gs_usb protocol in Windows.
 
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/8da40527-1ded-48d2-a7d4-de4685cd5034" />
 
