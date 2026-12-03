@@ -133,6 +133,12 @@ west build -p always -b usbcanfd_dual  cannectivity/app/ -- -DCONFIG_USBD_GS_USB
 </pre>
 
 
+<img width="400" src="https://github.com/user-attachments/assets/a508788d-5727-4ed4-b45b-816edb9ab047" />
+
+
+
+
+
 
 **CANBRIDGE G473 (3 ch)** 
 
