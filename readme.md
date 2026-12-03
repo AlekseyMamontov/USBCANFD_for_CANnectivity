@@ -274,9 +274,10 @@ https://github.com/phnahes/can-bus-analyzer
 
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/d621807a-9b7b-4202-b0ef-62c2955145db" />
 
-
 https://github.com/janimm/RealDash-extras
+
 https://forum.realdash.net/t/linux-version-info-and-install-instructions/1098
+
 
 
 
