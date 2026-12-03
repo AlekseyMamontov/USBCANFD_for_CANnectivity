@@ -269,6 +269,17 @@ https://github.com/phnahes/can-bus-analyzer
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/c630a2d3-ac7f-4b76-a1b5-97889007edbf" />
 
 
+
+# RealDash  Digital Dashboard & Telemetry (Linux,Win,Android)
+
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/d621807a-9b7b-4202-b0ef-62c2955145db" />
+
+
+https://github.com/janimm/RealDash-extras
+https://forum.realdash.net/t/linux-version-info-and-install-instructions/1098
+
+
+
 # 🖥️ RCAN Tools
 
 https://rcantools.com/index.html  
@@ -302,11 +313,6 @@ https://github.com/Chanchaldhiman/CANviz
 https://www.qt.io/blog/qt-can-bus-api-extensions
 
 https://canpie.github.io/
-
-# RealDash
-https://github.com/janimm/RealDash-extras
-
-https://forum.realdash.net/t/linux-version-info-and-install-instructions/1098
 
 # more info 
 https://github.com/iDoka/awesome-canbus?tab=readme-ov-file#arm
