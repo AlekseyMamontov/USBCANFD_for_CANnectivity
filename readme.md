@@ -216,6 +216,8 @@ can-module.com
 
 *CAN Bus Software Overview* 
 
+
+
 # SocketCAN, can-utils
 
 <img width="50"  alt="image" src="https://github.com/user-attachments/assets/4599cf1c-6836-4b64-87ad-56a6bc628432" />
@@ -244,6 +246,21 @@ Jayachandran Dharuman (https://github.com/OpenAutoDiagLabs/cangaroo)
 Wikilift (https://github.com/wikilift/CANgaroo
 
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/f8424309-0d9e-4b3b-a7cb-6bd4fdba01cb" />
+
+
+# ECU HUD Hacker (Windows, CANdlelight2.5)
+
+https://netcult.ch/elmue/HUD%20ECU%20Hacker/
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ba4be45a-cd73-4e79-9abd-2cc564fae645" />
+
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/e0985ecc-7b8e-434a-8c33-f468ef6b420c" />
+
+
+* firmware *
+https://github.com/Elmue/CANable-2.5-firmware-Slcan-and-Candlelight
+
+
 
 #  SavvyCAN
 
