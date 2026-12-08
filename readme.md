@@ -36,18 +36,9 @@ The author is aware of this issue, but it looks like he has put it on the back b
 https://github.com/CANnectivity/cannectivity/issues/217
 
 <pre>
- update 19.11.2026
- 
-This patch for the adapter resolves the issue where CAN channels
- freeze when a transmission problem occurs on a single channel. 
-Other channels continue to operate as expected.
- 
-https://github.com/AlekseyMamontov/USBCANFD_for_CANnectivity/blob/main/cannectivity/gs_usb_nonblocking.zip
- 
-You need to replace the files in cannectivity/subsys/usb/device_next/class, 
- or clone my fork and build the firmware from there,
- as this fix has not yet been merged into the main CANnectivity repository.
- 
+This pull request resolves the issue where other channels freeze when there is no ACK on one of them in CANnectivity: https://github.com/CANnectivity/cannectivity/pull/290
+
+Firmware builds with this fix included are in the flash folder.
 </pre>
 
 
