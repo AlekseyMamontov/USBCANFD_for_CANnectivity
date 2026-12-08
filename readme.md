@@ -192,6 +192,11 @@ sudo ip link set can0 up type can bitrate 500000 dbitrate 8000000 fd on
 <pre>
 echo 'ACTION=="add", SUBSYSTEM=="usb", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="ca01", RUN+="/sbin/modprobe gs_usb", RUN+="/bin/sh -c \"echo 1209 ca01 > /sys/bus/usb/drivers/gs_usb/new_id\""' | sudo tee /etc/udev/rules.d/99-cannectivity.rules
 </pre>
+
+<img width="400" src="https://github.com/user-attachments/assets/a508788d-5727-4ed4-b45b-816edb9ab047" />
+
+
+
 ----------------------------
 can-module.com
 --------------------------
@@ -209,8 +214,6 @@ can-module.com
 <img src="https://github.com/AlekseyMamontov/CANnectivity-CANFD-adapters/blob/main/img/Box_CANFD_DUAL_adapter.jpg" width="300" alt="3D-printable enclosures for CAN FD adapters">
 <img src="https://github.com/AlekseyMamontov/CANnectivity-CANFD-adapters/blob/main/img/Box_CANFD_DUAL_adapter2.jpg" width="300" alt="3D-printable enclosures for CAN FD adapters">
 
-<img width="400" src="https://github.com/user-attachments/assets/a508788d-5727-4ed4-b45b-816edb9ab047" />
-
 ***3D-printable enclosure for USBCANFD DUAL with M3 screws and heat-set inserts (freecad, step, stl, bambulab)***
 
 Light pipes for the RX/TX LEDs, reset button plunger, removable 120 Ω jumper holders and two-colour labels. Built from a FreeCAD Python script.
@@ -219,6 +222,7 @@ Light pipes for the RX/TX LEDs, reset button plunger, removable 120 Ω jumper ho
 
 <img src="3D/3D_box_usbcanfd_dual_m3_nut/img/photo_top_assembled.jpg" height="280" alt="3D-printable enclosure for USBCANFD DUAL, M3 screws">
 <img src="3D/3D_box_usbcanfd_dual_m3_nut/img/render_exploded.png" height="280" alt="3D-printable enclosure for USBCANFD DUAL, exploded view">
+
 
 
 
