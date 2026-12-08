@@ -211,6 +211,17 @@ can-module.com
 
 <img width="400" src="https://github.com/user-attachments/assets/a508788d-5727-4ed4-b45b-816edb9ab047" />
 
+***3D-printable enclosure for USBCANFD DUAL with M3 screws and heat-set inserts (freecad, step, stl, bambulab)***
+
+Light pipes for the RX/TX LEDs, reset button plunger, removable 120 Ω jumper holders and two-colour labels. Built from a FreeCAD Python script.
+
+[3D_box_usbcanfd_dual_m3_nut](3D/3D_box_usbcanfd_dual_m3_nut/)
+
+<img src="3D/3D_box_usbcanfd_dual_m3_nut/img/photo_top_assembled.jpg" height="280" alt="3D-printable enclosure for USBCANFD DUAL, M3 screws">
+<img src="3D/3D_box_usbcanfd_dual_m3_nut/img/render_exploded.png" height="280" alt="3D-printable enclosure for USBCANFD DUAL, exploded view">
+
+
+
 
 *CAN Bus Software Overview* 
 
