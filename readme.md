@@ -36,18 +36,14 @@ The author is aware of this issue, but it looks like he has put it on the back b
 https://github.com/CANnectivity/cannectivity/issues/217
 
 <pre>
- update 19.11.2026
+
+ usb: device_next: class: gs_usb: per-channel TX queue- #290
+
+ https://github.com/CANnectivity/cannectivity/pull/290
  
-This patch for the adapter resolves the issue where CAN channels
- freeze when a transmission problem occurs on a single channel. 
-Other channels continue to operate as expected.
- 
-https://github.com/AlekseyMamontov/USBCANFD_for_CANnectivity/blob/main/cannectivity/gs_usb_nonblocking.zip
- 
-You need to replace the files in cannectivity/subsys/usb/device_next/class, 
- or clone my fork and build the firmware from there,
- as this fix has not yet been merged into the main CANnectivity repository.
- 
+This pull request resolves the issue where other channels freeze when there is no ACK on one of them in CANnectivity: https://github.com/CANnectivity/cannectivity/pull/290
+
+Firmware builds with this fix included are in the flash folder.
 </pre>
 
 
@@ -213,17 +209,23 @@ can-module.com
 <img src="https://github.com/AlekseyMamontov/CANnectivity-CANFD-adapters/blob/main/img/Box_CANFD_DUAL_adapter.jpg" width="300" alt="3D-printable enclosures for CAN FD adapters">
 <img src="https://github.com/AlekseyMamontov/CANnectivity-CANFD-adapters/blob/main/img/Box_CANFD_DUAL_adapter2.jpg" width="300" alt="3D-printable enclosures for CAN FD adapters">
 
+<img width="400" src="https://github.com/user-attachments/assets/a508788d-5727-4ed4-b45b-816edb9ab047" />
+
 ***3D-printable enclosure for USBCANFD DUAL with M3 screws and heat-set inserts (freecad, step, stl, bambulab)***
 
 Light pipes for the RX/TX LEDs, reset button plunger, removable 120 Ω jumper holders and two-colour labels. Built from a FreeCAD Python script.
 
 [3D_box_usbcanfd_dual_m3_nut](3D/3D_box_usbcanfd_dual_m3_nut/)
 
-<img src="img/photo_top_assembled.jpg" height="280" alt="3D-printable enclosure for USBCANFD DUAL, M3 screws">
-<img src="img/render_exploded.png" height="280" alt="3D-printable enclosure for USBCANFD DUAL, exploded view">
+<img src="3D/3D_box_usbcanfd_dual_m3_nut/img/photo_top_assembled.jpg" height="280" alt="3D-printable enclosure for USBCANFD DUAL, M3 screws">
+<img src="3D/3D_box_usbcanfd_dual_m3_nut/img/render_exploded.png" height="280" alt="3D-printable enclosure for USBCANFD DUAL, exploded view">
+
+
 
 
 *CAN Bus Software Overview* 
+
+
 
 # SocketCAN, can-utils
 
@@ -235,16 +237,27 @@ https://github.com/linux-can
 
 
 
-# <img src="https://github.com/Schildkroet/CANgaroo/raw/master/src/assets/cangaroo.png" width="48" height="48"> CANgaroo
+# <img src="https://github.com/Schildkroet/CANgaroo/raw/master/src/assets/cangaroo.png" width="48" height="48"> CANgaroo ( Windows, Linux)
 
 Schildkroet (https://github.com/Schildkroet/CANgaroo)
 
-This CANgaroo version 0.6.2 works correctly with CANnectivity CAN FD and Candlelight 2.5 FD multichannel adapters using the gs_usb protocol in Windows.
+This CANgaroo version 0.7 works correctly with CANnectivity CAN FD and Candlelight 2.5 FD multichannel adapters using the gs_usb protocol in Windows.
 
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/8da40527-1ded-48d2-a7d4-de4685cd5034" />
 
 
+## New usbcanfd + lin 
 
+<img width="400" alt="2_adapters_Solo_LIN" src="https://github.com/user-attachments/assets/64845480-5883-4528-8683-287ac95082df" />
+
+<pre>
+The adapter supports LIN operation thanks to the Cangaroo project by Schildkroet (https://github.com/Schildkroet/CANgaroo). Once again, 
+I would like to thank him for his work and for not abandoning his project, as so often happens here on GitHub :)
+
+Firmware  
+https://github.com/AlekseyMamontov/USBCANFD_for_CANnectivity/blob/main/flash/usbcanfd_lin_cannectivity_07122026.bin
+ 
+</pre>
 
 Jayachandran Dharuman (https://github.com/OpenAutoDiagLabs/cangaroo)
 
@@ -253,6 +266,21 @@ Jayachandran Dharuman (https://github.com/OpenAutoDiagLabs/cangaroo)
 Wikilift (https://github.com/wikilift/CANgaroo
 
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/f8424309-0d9e-4b3b-a7cb-6bd4fdba01cb" />
+
+
+# ECU HUD Hacker (Windows, CANdlelight2.5)
+
+https://netcult.ch/elmue/HUD%20ECU%20Hacker/
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ba4be45a-cd73-4e79-9abd-2cc564fae645" />
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e723940d-6808-453c-aa06-46e05f34be2f" />
+
+* firmware 
+
+https://github.com/Elmue/CANable-2.5-firmware-Slcan-and-Candlelight
+
+
 
 #  SavvyCAN
 
@@ -268,7 +296,7 @@ https://www.wireshark.org/tools/
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/4ab0cf8e-a04c-4f79-9e5e-7fb9f0894ae9" />
 
 
-# CAN Analyzer
+# CAN Analyzer (Linux, macOS)
 
 https://github.com/phnahes/can-bus-analyzer
 
@@ -276,6 +304,18 @@ https://github.com/phnahes/can-bus-analyzer
 
 
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/c630a2d3-ac7f-4b76-a1b5-97889007edbf" />
+
+
+
+# RealDash  Digital Dashboard & Telemetry (Linux,Win,Android)
+
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/d621807a-9b7b-4202-b0ef-62c2955145db" />
+
+https://github.com/janimm/RealDash-extras
+
+https://forum.realdash.net/t/linux-version-info-and-install-instructions/1098
+
+
 
 
 # 🖥️ RCAN Tools
@@ -311,11 +351,6 @@ https://github.com/Chanchaldhiman/CANviz
 https://www.qt.io/blog/qt-can-bus-api-extensions
 
 https://canpie.github.io/
-
-# RealDash
-https://github.com/janimm/RealDash-extras
-
-https://forum.realdash.net/t/linux-version-info-and-install-instructions/1098
 
 # more info 
 https://github.com/iDoka/awesome-canbus?tab=readme-ov-file#arm
