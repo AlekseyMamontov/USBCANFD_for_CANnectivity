@@ -36,6 +36,11 @@ The author is aware of this issue, but it looks like he has put it on the back b
 https://github.com/CANnectivity/cannectivity/issues/217
 
 <pre>
+
+ usb: device_next: class: gs_usb: per-channel TX queue- #290
+
+ https://github.com/CANnectivity/cannectivity/pull/290
+ 
 This pull request resolves the issue where other channels freeze when there is no ACK on one of them in CANnectivity: https://github.com/CANnectivity/cannectivity/pull/290
 
 Firmware builds with this fix included are in the flash folder.
