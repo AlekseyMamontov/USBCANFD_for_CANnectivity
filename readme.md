@@ -228,9 +228,17 @@ Schildkroet (https://github.com/Schildkroet/CANgaroo)
 This CANgaroo version 0.7 works correctly with CANnectivity CAN FD and Candlelight 2.5 FD multichannel adapters using the gs_usb protocol in Windows.
 
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/8da40527-1ded-48d2-a7d4-de4685cd5034" />
+______________________
+## New usbcanfd + lin 
 
+<img width="600" alt="2_adapters_Solo_LIN" src="https://github.com/user-attachments/assets/64845480-5883-4528-8683-287ac95082df" />
 
+The adapter supports LIN operation thanks to the Cangaroo project by Schildkroet (https://github.com/Schildkroet/CANgaroo). Once again, 
+I would like to thank him for his work and for not abandoning his project, as so often happens here on GitHub :)
 
+Firmware  
+https://github.com/AlekseyMamontov/USBCANFD_for_CANnectivity/blob/main/flash/usbcanfd_lin_cannectivity_07122026.bin
+___________________________
 
 Jayachandran Dharuman (https://github.com/OpenAutoDiagLabs/cangaroo)
 
