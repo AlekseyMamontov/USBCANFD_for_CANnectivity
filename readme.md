@@ -259,20 +259,6 @@ This CANgaroo version 0.7 works correctly with CANnectivity CAN FD and Candlelig
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/8da40527-1ded-48d2-a7d4-de4685cd5034" />
 
 
-## New usbcanfd + lin 
-
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/846bdfb7-d076-4e13-a542-ea0fc5bde8e3" />
-
-
-<pre>
-The adapter supports LIN operation thanks to the Cangaroo project by Schildkroet (https://github.com/Schildkroet/CANgaroo). Once again, 
-I would like to thank him for his work and for not abandoning his project, as so often happens here on GitHub :)
-
-Firmware  
-https://github.com/AlekseyMamontov/USBCANFD_for_CANnectivity/blob/main/flash/usbcanfd_lin_cannectivity_07122026.bin
- 
-</pre>
-
 Jayachandran Dharuman (https://github.com/OpenAutoDiagLabs/cangaroo)
 
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/581d26fd-8e25-40ec-a364-900e12229ea9" />
