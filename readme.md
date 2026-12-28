@@ -252,7 +252,8 @@ This CANgaroo version 0.7 works correctly with CANnectivity CAN FD and Candlelig
 
 ## New usbcanfd + lin 
 
-<img width="400" alt="2_adapters_Solo_LIN" src="https://github.com/user-attachments/assets/64845480-5883-4528-8683-287ac95082df" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/846bdfb7-d076-4e13-a542-ea0fc5bde8e3" />
+
 
 <pre>
 The adapter supports LIN operation thanks to the Cangaroo project by Schildkroet (https://github.com/Schildkroet/CANgaroo). Once again, 
