@@ -123,10 +123,7 @@ export GNUARMEMB_TOOLCHAIN_PATH=/usr
 
 <pre>
 west build -p -b usbcanfd_dual  cannectivity/app/ -- -DFILE_SUFFIX=release
- 
-west build -p always -b usbcanfd_dual  cannectivity/app/ -- -DCONFIG_USBD_GS_USB_TX_NONBLOCKING=y
-
-</pre>
+ </pre>
 
 
 
@@ -136,10 +133,22 @@ west build -p always -b usbcanfd_dual  cannectivity/app/ -- -DCONFIG_USBD_GS_USB
 
 <pre>
  west build -p -b canbridge_g473  cannectivity/app/ -- -DFILE_SUFFIX=release
- 
- west build -p always -b canbridge_G473  cannectivity/app/ -- -DCONFIG_USBD_GS_USB_TX_NONBLOCKING=y
-
 </pre>
+
+
+**USBCANFDLIN + LIN**
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/846bdfb7-d076-4e13-a542-ea0fc5bde8e3" />
+
+ project https://github.com/AlekseyMamontov/Zephyr_projects/tree/main/app_cannectivity_lin
+ 
+<pre>
+Composite USB device, VID:PID 1d50:606f
+ ├─ IF0  gs_usb   (vendor, protocol 0xFF)  CAN FD   -> Linux gs_usb / candle_api
+ ├─ IF1  lin_usb  (vendor, protocol 0x01)  LIN      -> CANgaroo LindeApiDriver
+ └─      DFU runtime (from CANnectivity)
+</pre>
+
 
 
 
