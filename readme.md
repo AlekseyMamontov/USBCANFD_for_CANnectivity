@@ -110,7 +110,7 @@ export GNUARMEMB_TOOLCHAIN_PATH=/usr
 
 **USB CAN FD SOLO  (1 ch)**     
 
-<img src="https://github.com/AlekseyMamontov/CANnectivity-CANFD-adapters/blob/main/img/G431_2.png" width="300" alt="CANnectivity g431 can-module.com">
+<img src="https://github.com/AlekseyMamontov/CANnectivity-CANFD-adapters/blob/main/img/G431_2.png" width="500" alt="CANnectivity g431 can-module.com">
 
 <pre>west build -p -b usbcanfd_solo  cannectivity/app/ -- -DFILE_SUFFIX=release</pre>
 
@@ -119,7 +119,7 @@ export GNUARMEMB_TOOLCHAIN_PATH=/usr
 
 **USB CAN FD DUAL  (2ch)**   
 
-<img src="https://github.com/AlekseyMamontov/CANnectivity-CANFD-adapters/blob/main/img/G473.png" width="300" alt="CANnectivity g473 can-module.com">
+<img src="https://github.com/AlekseyMamontov/CANnectivity-CANFD-adapters/blob/main/img/G473.png" width="500" alt="CANnectivity g473 can-module.com">
 
 <pre>
 west build -p -b usbcanfd_dual  cannectivity/app/ -- -DFILE_SUFFIX=release
@@ -129,7 +129,7 @@ west build -p -b usbcanfd_dual  cannectivity/app/ -- -DFILE_SUFFIX=release
 
 **CANBRIDGE G473 (3 ch)** 
 
-<img src="https://github.com/AlekseyMamontov/CANnectivity-CANFD-adapters/blob/main/img/CanBridge.png" width="300" alt="CANnectivity g473 can-module.com">
+<img src="https://github.com/AlekseyMamontov/CANnectivity-CANFD-adapters/blob/main/img/CanBridge.png" width="500" alt="CANnectivity g473 can-module.com">
 
 <pre>
  west build -p -b canbridge_g473  cannectivity/app/ -- -DFILE_SUFFIX=release
@@ -138,7 +138,7 @@ west build -p -b usbcanfd_dual  cannectivity/app/ -- -DFILE_SUFFIX=release
 
 **USBCANFDLIN + LIN**
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/846bdfb7-d076-4e13-a542-ea0fc5bde8e3" />
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/846bdfb7-d076-4e13-a542-ea0fc5bde8e3" />
 
  project https://github.com/AlekseyMamontov/Zephyr_projects/tree/main/app_cannectivity_lin
  
