@@ -14,40 +14,33 @@ fork
 
 https://github.com/AlekseyMamontov/cannectivity
 
-+add
+### What is different in my fork
 
+- **A channel without a bus no longer stops the others.** Each channel now has its own TX thread. Before, one channel without an acknowledge ([issue #217](https://github.com/CANnectivity/cannectivity/issues/217)) blocked all channels of the adapter. When the bus comes back, the channel goes on by itself. Offered to the original project: [pull request #290](https://github.com/CANnectivity/cannectivity/pull/290).
+- **Faster USB.** Several USB transfers are queued in both directions, so received frames are no longer lost when both sides of the bus are busy. Offered to the original project: [pull request #304](https://github.com/CANnectivity/cannectivity/pull/304).
+- **Built for speed** instead of size.
+- **LED animation** at power-up: [boot_animation](https://github.com/CANnectivity/cannectivity/compare/main...AlekseyMamontov:cannectivity:boot_animation).
 
-added boards
+Measured on USBCANFD SOLO, 1 Mbit/s, 8 byte frames without a pause:
 
-usbcan_iso
+| Firmware | Frames per second |
+|---|---|
+| Original CANnectivity | 6841 |
+| My fork | **8458 (+24 %)** |
 
-usbcanfd_solo
+USBCANFD DUAL, one channel without a bus, the other one sending: all 135000 frames arrived, at 8 bit rates from 125 kbit/s to 1M/8M CAN FD.
 
-usbcanfd_dual
+**New firmware with these changes is in [flash/firmware_31_12_2026](https://github.com/AlekseyMamontov/USBCANFD_for_CANnectivity/tree/main/flash/firmware_31_12_2026)** (.hex files). The older CANnectivity builds in the flash folder do not have them.
 
-canbridge_g473
+- Tested on hardware: `usbcanfd_solo`, `usbcanfd_dual`, `usbcanfd_dual_bridge`.
+- Built, but not tested on hardware yet: `canbridge_g473`, `usbcan_iso`, `usbcanfd_lin`, `canbridge_g473_lin`.
+- `usbcanfd_dual_bridge` and `canbridge_g473_lin` are larger than 64 KB: clear the option byte **DBANK** (single bank mode) in STM32CubeProgrammer before flashing.
 
-led_boot indication during firmware startup
-https://github.com/CANnectivity/cannectivity/compare/main...AlekseyMamontov:cannectivity:boot_animation
+**CAN bridge for USBCANFD DUAL:** cut a CAN bus, put the adapter in between, and watch both halves: [app_cannectivity_bridge](https://github.com/AlekseyMamontov/Zephyr_projects/tree/main/app_cannectivity_bridge).
 
-It seems like the firmware contains a serious bug: the part of the code responsible for transmitting frames freezes if you try to send frames into a bus that is not connected to a live CAN network.
-The only way out is to reboot the adapter.
-The author is aware of this issue, but it looks like he has put it on the back burner for now, or he simply doesn't have the time )
-https://github.com/CANnectivity/cannectivity/issues/217
+### Thanks
 
-<pre>
-
- usb: device_next: class: gs_usb: per-channel TX queue- #290
-
- https://github.com/CANnectivity/cannectivity/pull/290
- 
-This pull request resolves the issue where other channels freeze when there is no ACK on one of them in CANnectivity: https://github.com/CANnectivity/cannectivity/pull/290
-
-Firmware builds with this fix included are in the flash folder.
-</pre>
-
-
-If I find some time, I will eventually fix this issue myself if the author doesn't beat me to it )
+Many thanks to [Henrik Brix Andersen](https://github.com/henrikbrixandersen), the author of CANnectivity, for including my boards **usbcan_iso**, **usbcanfd_solo**, **usbcanfd_dual** and **canbridge_g473** in his project ([#291](https://github.com/CANnectivity/cannectivity/pull/291)), and for all his work on CANnectivity and on CAN in Zephyr.
 
 At the moment, the most stable firmware in terms of error handling and overall performance is Elmue's Candlelight 2.5.
 https://github.com/Elmue/CANable-2.5-firmware-Slcan-and-Candlelight
