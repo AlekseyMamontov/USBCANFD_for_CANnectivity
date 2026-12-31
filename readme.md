@@ -254,6 +254,8 @@ This CANgaroo version 0.7 works correctly with CANnectivity CAN FD and Candlelig
 
 **Many thanks to [Schildkroet](https://github.com/Schildkroet)** for supporting and developing CANgaroo. He has done a great deal to move this project forward. Thanks to him, open source now has LIN bus support in CANgaroo, presented the way it should be, and my CAN and CAN FD + LIN adapters work with it. Thank you once again!
 
+
+
 Jayachandran Dharuman (https://github.com/OpenAutoDiagLabs/cangaroo)
 
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/581d26fd-8e25-40ec-a364-900e12229ea9" />
