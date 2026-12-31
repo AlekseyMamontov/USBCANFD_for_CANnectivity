@@ -256,6 +256,8 @@ This CANgaroo version 0.7 works correctly with CANnectivity CAN FD and Candlelig
 
 
 
+
+
 Jayachandran Dharuman (https://github.com/OpenAutoDiagLabs/cangaroo)
 
 <img width="500"  alt="image" src="https://github.com/user-attachments/assets/581d26fd-8e25-40ec-a364-900e12229ea9" />
